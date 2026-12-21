@@ -1,0 +1,258 @@
+[
+    {
+        "fullName":  "ReplicatedStorage.GameAudio",
+        "class":  "ModuleScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  23200,
+        "file":  "src/ReplicatedStorage/GameAudio.luau"
+    },
+    {
+        "fullName":  "ReplicatedStorage.SchoolTheme",
+        "class":  "ModuleScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  4878,
+        "file":  "src/ReplicatedStorage/SchoolTheme.luau"
+    },
+    {
+        "fullName":  "ReplicatedStorage.UIHelpers",
+        "class":  "ModuleScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  50203,
+        "file":  "src/ReplicatedStorage/UIHelpers.luau"
+    },
+    {
+        "fullName":  "ServerScriptService.BugWanderServer",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Legacy",
+        "bytes":  5295,
+        "file":  "src/ServerScriptService/BugWanderServer.server.luau"
+    },
+    {
+        "fullName":  "ServerScriptService.ClassroomEventsServer",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Legacy",
+        "bytes":  15366,
+        "file":  "src/ServerScriptService/ClassroomEventsServer.server.luau"
+    },
+    {
+        "fullName":  "ServerScriptService.ClassroomGameplayServer",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Legacy",
+        "bytes":  46904,
+        "file":  "src/ServerScriptService/ClassroomGameplayServer.server.luau"
+    },
+    {
+        "fullName":  "ServerScriptService.ClassSessions",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Legacy",
+        "bytes":  10884,
+        "file":  "src/ServerScriptService/ClassSessions.server.luau"
+    },
+    {
+        "fullName":  "ServerScriptService.MenuPreferenceDefaults",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Legacy",
+        "bytes":  517,
+        "file":  "src/ServerScriptService/MenuPreferenceDefaults.server.luau"
+    },
+    {
+        "fullName":  "ServerScriptService.ModelInteractionServer",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Legacy",
+        "bytes":  531,
+        "file":  "src/ServerScriptService/ModelInteractionServer.server.luau"
+    },
+    {
+        "fullName":  "ServerScriptService.PhoneTasksServer",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Legacy",
+        "bytes":  22381,
+        "file":  "src/ServerScriptService/PhoneTasksServer.server.luau"
+    },
+    {
+        "fullName":  "ServerScriptService.SchoolLobbyServer",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Legacy",
+        "bytes":  4421,
+        "file":  "src/ServerScriptService/SchoolLobbyServer.server.luau"
+    },
+    {
+        "fullName":  "ServerScriptService.StudentDeskComputerServer",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Legacy",
+        "bytes":  12753,
+        "file":  "src/ServerScriptService/StudentDeskComputerServer.server.luau"
+    },
+    {
+        "fullName":  "ServerScriptService.TeacherNPCAI",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Legacy",
+        "bytes":  14975,
+        "file":  "src/ServerScriptService/TeacherNPCAI.server.luau"
+    },
+    {
+        "fullName":  "ServerStorage..build.notes",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Legacy",
+        "bytes":  212,
+        "file":  "src/ServerStorage/.build/notes.server.luau"
+    },
+    {
+        "fullName":  "ServerStorage..build.task",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Legacy",
+        "bytes":  3400,
+        "file":  "src/ServerStorage/.build/task.server.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.BugWiggleClient",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  3883,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/BugWiggleClient.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.ClassroomEventsClient",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  5769,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/ClassroomEventsClient.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.ClassroomFXClient",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  12329,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/ClassroomFXClient.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.ClassroomGameplayClient",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  14123,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/ClassroomGameplayClient.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.FirstPersonCamera",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  6036,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/FirstPersonCamera.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.GameAudioClient",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  133,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/GameAudioClient.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.GameplayCrosshairClient",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  1574,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/GameplayCrosshairClient.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.ModelInteractionUI",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  8948,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/ModelInteractionUI.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.PhoneTasksClient",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  75515,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/PhoneTasksClient.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.SchoolAudioClient",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  3389,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/SchoolAudioClient.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.SchoolRoundLobbyClient",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  48215,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/SchoolRoundLobbyClient.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.SprintStamina",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  2652,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/SprintStamina.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.StudentDeskComputerClient",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  163165,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/StudentDeskComputerClient.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.ThemedPromptClient",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  26009,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/ThemedPromptClient.client.luau"
+    },
+    {
+        "fullName":  "StarterPlayer.StarterPlayerScripts.WallClockClient",
+        "class":  "LocalScript",
+        "disabled":  false,
+        "runContext":  null,
+        "bytes":  1633,
+        "file":  "src/StarterPlayer/StarterPlayerScripts/WallClockClient.client.luau"
+    },
+    {
+        "fullName":  "Workspace.DrzwiMasywne.DoorServerController",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Server",
+        "bytes":  1427,
+        "file":  "src/Workspace/DrzwiMasywne/DoorServerController.server.luau"
+    },
+    {
+        "fullName":  "Workspace.DrzwiMasywne.DoorSmoothClientAnimator",
+        "class":  "Script",
+        "disabled":  false,
+        "runContext":  "Enum.RunContext.Client",
+        "bytes":  4737,
+        "file":  "src/Workspace/DrzwiMasywne/DoorSmoothClientAnimator.client.luau"
+    }
+]

@@ -1,0 +1,48 @@
+{
+  "name": "vikcior-dont-be-quiet",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$ignoreUnknownInstances": true,
+      "$path": "src/ReplicatedStorage"
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$ignoreUnknownInstances": true,
+      "$path": "src/ServerScriptService"
+    },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "$ignoreUnknownInstances": true,
+      ".build": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true,
+        "$path": "src/ServerStorage/.build"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$ignoreUnknownInstances": true,
+        "$path": "src/StarterPlayer/StarterPlayerScripts"
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "$ignoreUnknownInstances": true,
+      "DrzwiMasywne": {
+        "$className": "Model",
+        "$ignoreUnknownInstances": true,
+        "DoorServerController": {
+          "$path": "src/Workspace/DrzwiMasywne/DoorServerController.server.luau"
+        },
+        "DoorSmoothClientAnimator": {
+          "$path": "src/Workspace/DrzwiMasywne/DoorSmoothClientAnimator.client.luau"
+        }
+      }
+    }
+  }
+}
