@@ -11,16 +11,17 @@ Eksport place'a z Roblox Studio wygenerowany przez serwer MCP `Roblox_Studio`.
 
 ```text
 .
-├── default.project.json          # Konfiguracja projektu Rojo
-├── scripts-manifest.json         # Manifest wszystkich 32 skryptów (klasa, ścieżka, bajty, RunContext)
-├── src/                          # Wszystkie skrypty Luau (struktura zgodna z Rojo)
-│   ├── ReplicatedStorage/        # 3 ModuleScripts (GameAudio, SchoolTheme, UIHelpers)
-│   ├── ServerScriptService/      # 10 Server Scripts
-│   ├── ServerStorage/.build/     # 2 skrypty notatek/zadań (.build)
+├── VciorBequeit - wstepny plik.rbxl # Pełna kopia projektu Roblox Studio (1:1, otwieralna w Studio)
+├── default.project.json             # Konfiguracja projektu Rojo
+├── scripts-manifest.json            # Manifest wszystkich 32 skryptów (klasa, ścieżka, bajty, RunContext)
+├── src/                             # Wszystkie skrypty Luau (struktura zgodna z Rojo)
+│   ├── ReplicatedStorage/           # 3 ModuleScripts (GameAudio, SchoolTheme, UIHelpers)
+│   ├── ServerScriptService/         # 10 Server Scripts
+│   ├── ServerStorage/.build/        # 2 skrypty notatek/zadań (.build)
 │   ├── StarterPlayer/
-│   │   └── StarterPlayerScripts/ # 15 LocalScripts
-│   └── Workspace/DrzwiMasywne/   # DoorServerController (Server) + DoorSmoothClientAnimator (Client)
-└── place/                        # Pełny zrzut hierarchii i metadanych (JSON)
+│   │   └── StarterPlayerScripts/    # 15 LocalScripts
+│   └── Workspace/DrzwiMasywne/      # DoorServerController (Server) + DoorSmoothClientAnimator (Client)
+└── place/                           # Zrzut hierarchii i metadanych (JSON)
     ├── services.json                         # Wszystkie usługi poza Workspace (Lighting, ReplicatedStorage, StarterPack, TextChatService, itd.)
     ├── workspace-outside-classroom.json      # Wszystkie obiekty w Workspace poza Classroom (np. NauczycielR6, DrzwiMasywne, ClassroomExterior...)
     ├── workspace-classroom-props.json        # Walls, podłoga, InteractiveProps, SalaDetails
@@ -28,8 +29,8 @@ Eksport place'a z Roblox Studio wygenerowany przez serwer MCP `Roblox_Studio`.
     └── workspace-classroom-desks.json        # Pozycje/pivoty/atrybuty/elementy interaktywne wszystkich 19 biurek + szablony BiurkoSzkolne_1 i BiurkoNauczyciela
 ```
 
-## Uwaga dotycząca pełnej kopii binarnej (`.rbxl` / `.rbxlx`)
+## Pełna kopia binarna (`.rbxl`)
 
-Eksport przez MCP zapisuje kompletny kod źródłowy skryptów, hierarchię, właściwości, atrybuty, tagi, `ProximityPrompt`, światła, dźwięki oraz układ modeli. Nie zawiera jednak binarnych geometrii `CSG`/`UnionOperation`, `Terrain` ani surowych siatek `MeshPart`.
+Repozytorium zawiera pełny plik projektu **`VciorBequeit - wstepny plik.rbxl`** (434 266 B), zapisany bezpośrednio z Roblox Studio — można go otworzyć dwuklikiem w Studio jako kompletną kopię 1:1 (razem z `Workspace`, wszystkimi biurkami, `CFrame`, siatkami, unionami, UI i skryptami).
 
-Aby mieć również 100% binarną kopię zapasową place'a w tym repozytorium, w Roblox Studio wybierz **Plik → Zapisz do pliku** (`.rbxl` lub `.rbxlx`) i wrzuć zapisany plik do tego folderu, a następnie zrób `git add` + `git commit` + `git push`.
+Folder `src/` oraz `place/` służą dodatkowo do wygodnego przeglądania kodu, historii zmian (diffów) i pracy z Rojo bezpośrednio na GitHubie.
